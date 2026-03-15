@@ -1,3 +1,5 @@
+*Note: This is just some experimental code I put together with Claude and OpenAI. Use at your own risk, it's not been tested by a human yet for anything.*
+
 # miniml
 
 A compact, single-header C++17 neural network library for experimentation. No external dependencies, no exceptions, no RTTI, no iostream. Everything is float32, row-major, contiguous. Builds clean on Linux (gcc/clang) and Windows (MSVC).
